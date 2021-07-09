@@ -2,7 +2,7 @@ Welcome to the SmartPlant wiki!
 
 ***
 
-Here is complete instruction of what you will need to build same project:
+Here is the complete instruction of what you will need to build the same project:
 
 1. First you will need PCB. You can order one on PCBWay, 4PCB, JLCPCB or any other manufacture.
 > To order the PCB you will be asked for Gerber files. Each manufacture has different export configurations, so in most cases you will need to do it manually throw KiCad. As I personally use JLCPCB, [here is Gerber](files/JLCPCB-gerber.zip "JLCPCB Gerber ZIP") that I generated.
